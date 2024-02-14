@@ -12,7 +12,7 @@
 [package]
 edition = "2021"
 name = "virtio-queue"
-version = "0.9.0"
+version = "0.11.0"
 authors = ["The Chromium OS Authors"]
 description = "virtio queue implementation"
 readme = "README.md"
@@ -29,22 +29,22 @@ harness = false
 version = "0.4.17"
 
 [dependencies.virtio-bindings]
-version = "0.2.1"
+version = "0.2.2"
 
 [dependencies.vm-memory]
-version = "0.12.0"
+version = "0.14.0"
 
 [dependencies.vmm-sys-util]
-version = "0.11.0"
+version = "0.12.1"
 
 [dev-dependencies.criterion]
-version = "0.3.0"
+version = "0.5.1"
 
 [dev-dependencies.memoffset]
-version = "0.7.1"
+version = "0.9.0"
 
 [dev-dependencies.vm-memory]
-version = "0.12.0"
+version = "0.14.0"
 features = [
     "backend-mmap",
     "backend-atomic",
